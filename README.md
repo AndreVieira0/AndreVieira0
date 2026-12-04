@@ -1,5 +1,5 @@
 
-<h1 align="center">André Lima Vieira</h1>
+<h3 align="center">André Lima Vieira</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Desenvolvedor+Full-Stack;Desenvolvimento+Web+e+Mobile;Engenharia+de+Software" alt="Apresentação profissional"/>
@@ -13,7 +13,9 @@ Tenho interesse na construção de soluções completas, desde a prototipação 
 
 ## Tecnologias
 
-<table>
+<div align="center">
+
+<table align="center">
   <tr>
     <td width="33%" valign="top">
       <strong>Linguagens</strong>
@@ -66,6 +68,8 @@ Tenho interesse na construção de soluções completas, desde a prototipação 
     </td>
   </tr>
 </table>
+
+</div>
 
 ## Áreas de interesse
 
