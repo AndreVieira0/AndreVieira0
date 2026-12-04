@@ -19,13 +19,8 @@
 
 Estudante de Ciência da Computação e desenvolvedor Full-Stack,
 com experiência prática no desenvolvimento de aplicações web
-e mobile, APIs REST e bancos de dados relacionais.
-
-Meu foco está na construção de soluções completas, arquitetura
+e mobile, APIs REST e bancos de dados relacionais. Meu foco está na construção de soluções completas, arquitetura
 de software, qualidade de código e experiência do usuário.
-
-Atualmente, busco oportunidades de estágio e desenvolvimento
-de software em nível júnior.
 
 ## Technologies
 
