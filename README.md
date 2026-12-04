@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Desenvolvedor+Full-Stack;Desenvolvimento+Web+e+Mobile;Engenharia+de+Software" alt="Apresentação profissional"/>
 </p>
 
-## <h2>Sobre mim</h2>
+## Sobre mim
 
 Graduando em Ciência da Computação pela Universidade de Fortaleza (UNIFOR), com experiência prática no desenvolvimento de aplicações web e mobile, APIs REST e bancos de dados relacionais.
 Tenho interesse na construção de soluções completas, desde a prototipação e definição de regras de negócio até a implementação de interfaces, arquitetura de sistemas e testes de software.
