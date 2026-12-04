@@ -1,78 +1,156 @@
-<div align="center">
 
-# André Vieira — #OpenToWork
+<h1 align="center">André Lima Vieira</h1>
 
-**Estudante de Ciência da Computação @ Unifor · Desenvolvimento Full-Stack**
+<p align="center">
+  <strong>Full-Stack Developer | Web & Mobile</strong>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andré-vieira-458b79233)
-[![Gmail](https://img.shields.io/badge/andrelimavieira09@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrelimavieira09@gmail.com)
+<p align="center">
+  Computer Science @ UNIFOR · Fortaleza, Brazil
+</p>
 
-</div>
-
----
-
-##  Sobre mim
-
-Sou estudante de Ciência da Computação na **Unifor** (Fortaleza, CE), com interesse em entender o desenvolvimento de software por completo — do banco de dados até a interface final. Gosto de construir soluções eficientes e bem estruturadas, com código limpo e de qualidade.
-
-Estou em busca de oportunidades para crescer como desenvolvedor e contribuir com projetos relevantes.
-
----
-
-##  No que estou trabalhando
-
-- **Web & Mobile** — Focado no ecossistema Node.js com React e React Native
-- **Back-end** — Construindo APIs com NestJS, Express e MySQL
-- **TypeScript** — Utilizando como base em todo o desenvolvimento para garantir qualidade e segurança no código
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20Work-238636?style=flat-square"/>
+  <a href="mailto:andrelimavieira09@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-##  Tecnologias
+## Sobre mim
 
-<div align="center">
+Graduando em Ciência da Computação pela Universidade de Fortaleza
+(UNIFOR), com experiência prática em desenvolvimento Full-Stack,
+aplicações web e mobile, APIs REST e bancos de dados relacionais.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white)
+Tenho interesse em desenvolver soluções completas, desde a
+prototipação e definição de regras de negócio até a implementação
+de interfaces, arquitetura de backend e testes de software.
 
-</div>
+- Engenharia e arquitetura de software
+- Desenvolvimento web e mobile
+- Segurança e qualidade de código
+- Acessibilidade e experiência do usuário
+- Sistemas distribuídos e microsserviços
+- Aberto a oportunidades de estágio e nível júnior
+
+## Tech Stack
+
+### Linguagens
+
+![Languages](https://skillicons.dev/icons?i=ts,js,python,java,elixir,html,css)
+
+### Frontend & Mobile
+
+![Frontend](https://skillicons.dev/icons?i=react,tailwind,bootstrap,flutter)
+
+React Native · Expo · Expo Router · FlutterFlow
+
+### Backend
+
+![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,spring)
+
+NestJS · Spring Boot · Phoenix · REST APIs
+
+### Database & ORM
+
+![Database](https://skillicons.dev/icons?i=postgres,mysql,firebase,prisma)
+
+### DevOps & Tools
+
+![Tools](https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,postman,figma)
+
+### Testes e qualidade de software
+
+![Testing](https://skillicons.dev/icons?i=jest)
+
+Testes unitários · E2E · SOLID · Clean Architecture · MVC
 
 ---
 
-##  Estatísticas do GitHub
+## Projetos em destaque
 
-<div align="center">
+### Arrumaí — Marketplace Mobile Full-Stack
 
-[![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AndreVieira0&theme=tokyonight)](https://github.com/AndreVieira0)
+**TCC | 2026.2**
 
-</div>
+Plataforma mobile que conecta consumidores e pequenos produtores
+locais, com foco em acessibilidade digital e comércio regional.
 
-<div align="center">
+- Catálogo, pedidos e gerenciamento de estoque.
+- Chat e acompanhamento de faturamento.
+- Sistema de recomendação de produtos.
+- Hubs de retirada.
+- Modo guiado para usuários com baixo letramento.
+- Autenticação JWT e controle de acesso por perfis.
 
-[![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AndreVieira0&theme=tokyonight)](https://github.com/AndreVieira0)
-[![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AndreVieira0&theme=tokyonight)](https://github.com/AndreVieira0)
+**Stack:** React Native, Expo Router, TypeScript, NestJS,
+PostgreSQL, Prisma e Docker.
 
-</div>
+### HealthSys — Sistema de Gestão Hospitalar
+
+**Projeto acadêmico | 2026.1**
+
+Sistema hospitalar baseado em arquitetura de microsserviços,
+com suporte à operação offline, conteinerização e CI/CD.
+
+**Stack:** React, Java, Spring Boot, Docker e Kubernetes.
+
+### [Ride Fast — API REST](https://github.com/AndreVieira0/ride_fast)
+
+**Projeto acadêmico | 2025.2**
+
+API para uma plataforma de transporte, com gerenciamento de
+usuários, motoristas, veículos, corridas, pagamentos e avaliações.
+
+- Autenticação JWT.
+- Controle de acesso por perfis.
+- Máquina de estados para o ciclo de vida das corridas.
+- Modelagem de regras de negócio.
+
+**Stack:** Elixir, Phoenix, MySQL e Ecto.
+
+### Sistema Distribuído — Consenso Raft
+
+**Projeto acadêmico | 2026.1**
+
+Sistema distribuído cliente-servidor em Java, aplicando
+conceitos de replicação de dados, eleição de líder e algoritmo
+de consenso Raft, com foco em consistência e tolerância a falhas.
+
+**Stack:** Java e sistemas distribuídos.
 
 ---
 
-##  Atualmente estudando
+## Engenharia de Software
 
-- Padrões avançados do NestJS (guards, interceptors, pipes)
-- Docker e deploy em containers
-- Princípios de Clean Architecture
+- Clean Architecture, SOLID e MVC
+- Microsserviços e sistemas distribuídos
+- Autenticação e autorização JWT
+- Modelagem de bancos de dados relacionais
+- Testes unitários e E2E
+- Docker, Kubernetes e CI/CD
+- Gitflow, Scrum e Kanban
+- Prototipação, usabilidade e acessibilidade digital
 
 ---
 
-<div align="center">
+## Formação
 
-*Vamos nos conectar e construir algo juntos!*
+**Ciência da Computação — UNIFOR**  
+Conclusão prevista: 2027.1
 
-</div>
+**Técnico em Informática — EEEP Dona Creusa do Carmo Rocha**  
+2019 – 2021
+
+---
+
+## Contato
+
+- Email: andrelimavieira09@gmail.com
+- GitHub: [AndreVieira0](https://github.com/AndreVieira0)
+
+<p align="center">
+  Building software with purpose.
+</p>
