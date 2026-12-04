@@ -1,5 +1,5 @@
 
-<h3 align="center">André Lima Vieira</h3>
+<h1 align="center">André Lima Vieira</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Desenvolvedor+Full-Stack;Desenvolvimento+Web+e+Mobile;Engenharia+de+Software" alt="Apresentação profissional"/>
@@ -80,9 +80,7 @@ Tenho interesse na construção de soluções completas, desde a prototipação 
 - Automação, conteinerização e integração contínua
 - Experiência do usuário e acessibilidade digital
 
-## Contato
-
-Vamos nos conectar?
+## Vamos nos conectar?
 
 <p>
   <a href="https://www.linkedin.com/in/andr%C3%A9-vieira-458b79233/">
