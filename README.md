@@ -8,7 +8,6 @@
 ## Sobre mim
 
 Graduando em Ciência da Computação pela Universidade de Fortaleza (UNIFOR), com experiência prática no desenvolvimento de aplicações web e mobile, APIs REST e bancos de dados relacionais.
-
 Tenho interesse na construção de soluções completas, desde a prototipação e definição de regras de negócio até a implementação de interfaces, arquitetura de sistemas e testes de software.
 
 ## Tecnologias
@@ -83,10 +82,11 @@ Tenho interesse na construção de soluções completas, desde a prototipação 
 ## Vamos nos conectar?
 
 <p>
-  <a href="https://www.linkedin.com/in/andr%C3%A9-vieira-458b79233/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
   <a href="mailto:andrelimavieira09@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/>
+    <img height="40" src="https://skillicons.dev/icons?i=gmail" alt="Gmail"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/andr%C3%A9-vieira-458b79233/">
+    <img height="40" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
   </a>
 </p>
