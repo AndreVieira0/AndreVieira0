@@ -13,16 +13,58 @@ Tenho interesse na construção de soluções completas, desde a prototipação 
 
 ## Tecnologias
 
-<p>
-  <img height="35" src="https://skillicons.dev/icons?i=ts,js,python,java,elixir,html,css,react,flutter" alt="Tecnologias"/>
-</p>
+**Linguagens de programação**
 
 <p>
-  <img height="35" src="https://skillicons.dev/icons?i=tailwind,bootstrap,nodejs,nestjs,express,spring,postgres,mysql,firebase" alt="Tecnologias"/>
+  <img height="35" src="https://skillicons.dev/icons?i=ts,js,python,java,elixir" alt="Linguagens de programação"/>
 </p>
 
+**Front-end Web**
+
 <p>
-  <img height="35" src="https://skillicons.dev/icons?i=prisma,docker,kubernetes,git,github,githubactions,jest,postman,figma" alt="Tecnologias"/>
+  <img height="35" src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap" alt="Front-end Web"/>
+</p>
+
+**Desenvolvimento Mobile**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=react,flutter" alt="React Native e Flutter"/>
+</p>
+
+**Back-end**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring" alt="Back-end"/>
+</p>
+
+**Banco de dados e ORM**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=postgres,mysql,firebase,prisma" alt="Banco de dados e ORM"/>
+</p>
+
+**Infraestrutura e DevOps**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions" alt="Infraestrutura e DevOps"/>
+</p>
+
+**Versionamento**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=git,github" alt="Versionamento"/>
+</p>
+
+**Testes e ferramentas de desenvolvimento**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=jest,postman" alt="Testes e ferramentas"/>
+</p>
+
+**Design e prototipação**
+
+<p>
+  <img height="35" src="https://skillicons.dev/icons?i=figma" alt="Design e prototipação"/>
 </p>
 
 ## Áreas de interesse
@@ -35,6 +77,8 @@ Tenho interesse na construção de soluções completas, desde a prototipação 
 - Experiência do usuário e acessibilidade digital
 
 ## Contato
+
+Vamos nos conectar?
 
 <p>
   <a href="https://www.linkedin.com/in/andr%C3%A9-vieira-458b79233/">
